@@ -31,7 +31,6 @@ bluez-utils
 bluetui
 noto-fonts-extra
 mpv
-dunst
 jq
 freerdp
 remmina
