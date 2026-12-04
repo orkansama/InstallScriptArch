@@ -1,6 +1,6 @@
 vim
 rofi
-waybar
+noctalia
 hyprland
 kitty
 firefox
