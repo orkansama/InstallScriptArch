@@ -1,6 +1,6 @@
 vim
 rofi
-waybar
+noctalia
 hyprland
 kitty
 firefox
@@ -20,8 +20,6 @@ which
 keyd
 htop
 drawio-desktop
-hyprpaper
-sddm
 brightnessctl
 qt6-svg
 qt6-declarative
@@ -33,8 +31,6 @@ bluez-utils
 bluetui
 noto-fonts-extra
 mpv
-hyprshot
-dunst
 jq
 freerdp
 remmina
@@ -50,3 +46,4 @@ docker
 openssh
 zsh
 zoxide
+networkmanager

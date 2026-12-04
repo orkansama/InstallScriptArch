@@ -2,10 +2,13 @@
 set -e
 ROOT=$(pwd)
 
+# Enable [extra] repo
+sudo sed -i '/^#\[extra\]/,/^#Include = \/etc\/pacman.d\/mirrorlist/ s/^#//' /etc/pacman.conf
+
 # Install pacman packages
-pacman_packages="./packages.txt"
 yay_dir_name="yay"
-sudo pacman -S --needed --noconfirm - < "$pacman_packages"
+pacman_packages="./packages.txt"
+sudo pacman -Sy --needed --noconfirm - < "$pacman_packages"
 
 # Install yay per pacman
 sudo pacman -S --needed --noconfirm base-devel git && git clone https://aur.archlinux.org/yay.git && cd $yay_dir_name && makepkg -si --noconfirm
@@ -34,6 +37,7 @@ systemctl --user enable --now pipewire pipewire-pulse wireplumber
 sudo systemctl enable keyd --now
 sudo systemctl enable sddm.service
 sudo systemctl enable bluetooth.service
+sudo systemctl enable --now NetworkManager
 
 printf "dont forget to change git auth to ssh!"
 echo "Installation completed"
