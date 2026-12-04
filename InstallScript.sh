@@ -37,6 +37,7 @@ systemctl --user enable --now pipewire pipewire-pulse wireplumber
 sudo systemctl enable keyd --now
 sudo systemctl enable sddm.service
 sudo systemctl enable bluetooth.service
+sudo systemctl enable --now NetworkManager
 
 printf "dont forget to change git auth to ssh!"
 echo "Installation completed"

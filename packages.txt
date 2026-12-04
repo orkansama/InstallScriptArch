@@ -46,3 +46,4 @@ docker
 openssh
 zsh
 zoxide
+networkmanager
