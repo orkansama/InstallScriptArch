@@ -13,8 +13,9 @@ A personal post-install script for setting up a fresh Arch Linux (Hyprland-based
 4. Clones [orkansama/dotfiles](https://github.com/orkansama/dotfiles) into `~/projects/dotfiles` and runs its `automatic-symlink-creator.sh`.
 5. Sets `zsh` as the default shell.
 6. Symlinks the `keyd` config from the dotfiles repo to `/etc/keyd`.
-7. Enables and starts user-level audio services (`pipewire`, `pipewire-pulse`, `wireplumber`).
-8. Enables system services: `keyd`, `sddm`, `bluetooth`.
+7. Configures SDDM to use the Silent theme (`catppuccin-mocha` preset) by copying `replacement_files/sddm/sddm.conf` to `/etc/sddm.conf` and `replacement_files/sddm/metadata.desktop` into the theme directory.
+8. Enables and starts user-level audio services (`pipewire`, `pipewire-pulse`, `wireplumber`).
+9. Enables system services: `keyd`, `sddm`, `bluetooth`.
 
 ## Prerequisites
 

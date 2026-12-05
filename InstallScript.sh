@@ -33,6 +33,11 @@ cd $dotfiles_directory
 chsh -s $(which zsh)
 sudo ln -s "$dotfiles_directory/keyd" "/etc/keyd"
 
+silent_theme_dir="/usr/share/sddm/themes/silent"
+
+sudo cp "$ROOT/replacement_files/sddm/sddm.conf" /etc/sddm.conf
+sudo cp "$ROOT/replacement_files/sddm/metadata.desktop" "$silent_theme_dir/metadata.desktop"
+
 systemctl --user enable --now pipewire pipewire-pulse wireplumber
 sudo systemctl enable keyd --now
 sudo systemctl enable sddm.service
